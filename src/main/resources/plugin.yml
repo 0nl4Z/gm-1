@@ -1,0 +1,12 @@
+name: Skrzynki
+version: 1.0.0
+main: pl.skrzynki.Skrzynki
+api-version: '26.3'
+commands:
+  skrzynka:
+    description: Skrzynki i klucze
+    usage: /skrzynka <postaw typ|usun|klucz gracz typ [ilosc]|edytuj typ|lista typ|szansa typ nr waga>
+    permission: skrzynki.admin
+permissions:
+  skrzynki.admin:
+    default: op

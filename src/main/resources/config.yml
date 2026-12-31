@@ -1,0 +1,29 @@
+# tekst pod nazwa klucza
+opis-klucza: "Klucz kupisz na www.lorimc.pl"
+
+# szansa = waga (im wieksza, tym czesciej wypada)
+skrzynki:
+  zwykla:
+    nazwa: "Zwykła"
+    nagrody:
+      - { item: BREAD, ilosc: 16, szansa: 50 }
+      - { item: IRON_INGOT, ilosc: 8, szansa: 35 }
+      - { item: DIAMOND, ilosc: 1, szansa: 15 }
+  epicka:
+    nazwa: "Epicka"
+    nagrody:
+      - { item: GOLD_INGOT, ilosc: 16, szansa: 50 }
+      - { item: DIAMOND, ilosc: 4, szansa: 35 }
+      - { item: ENDER_PEARL, ilosc: 8, szansa: 15 }
+  legendarna:
+    nazwa: "Legendarna"
+    nagrody:
+      - { item: DIAMOND, ilosc: 16, szansa: 60 }
+      - { item: NETHERITE_INGOT, ilosc: 1, szansa: 30 }
+      - { item: ELYTRA, ilosc: 1, szansa: 10 }
+  lori:
+    nazwa: "Lori"
+    nagrody:
+      - { item: GOLDEN_APPLE, ilosc: 8, szansa: 50 }
+      - { item: DIAMOND, ilosc: 8, szansa: 35 }
+      - { item: TOTEM_OF_UNDYING, ilosc: 1, szansa: 15 }
